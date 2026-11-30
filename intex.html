@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RISHIKA | Video Editor & Creative Artist</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #090909;
+  color: #fff;
+  font-family: 'DM Sans', sans-serif;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 8%;
+  border-bottom: 1px solid #222;
+  position: sticky;
+  top: 0;
+  background: rgba(9,9,9,.95);
+  z-index: 10;
+}
+
+.logo {
+  font-family: 'Space Grotesk';
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.logo span, .highlight { color: #ff593d; }
+
+nav a {
+  color: #aaa;
+  text-decoration: none;
+  margin-left: 25px;
+  font-size: 13px;
+}
+
+nav a:hover { color: #ff593d; }
+
+.hero {
+  min-height: 85vh;
+  padding: 120px 10% 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.tag {
+  color: #ff593d;
+  letter-spacing: 3px;
+  font-size: 12px;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-family: 'Space Grotesk';
+  font-size: clamp(55px, 10vw, 115px);
+  line-height: .98;
+  letter-spacing: -6px;
+  max-width: 950px;
+}
+
+.hero p {
+  color: #999;
+  max-width: 480px;
+  line-height: 1.8;
+  margin-top: 30px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 35px;
+  padding: 15px 28px;
+  background: #ff593d;
+  color: #090909;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 3px;
+  width: fit-content;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: white;
+  transform: translateY(-4px);
+}
+
+section {
+  padding: 100px 10%;
+}
+
+.section-label {
+  color: #ff593d;
+  letter-spacing: 3px;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.section-title {
+  font-family: 'Space Grotesk';
+  font-size: clamp(35px, 6vw, 60px);
+  margin-bottom: 45px;
+}
+
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.project {
+  background: #151515;
+  overflow: hidden;
+}
+
+.project video, .project img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  display: block;
+  background: #222;
+  transition: .5s;
+}
+
+.project:hover img,
+.project:hover video {
+  transform: scale(1.03);
+}
+
+.project-info { padding: 22px; }
+
+.project-info h3 {
+  font-family: 'Space Grotesk';
+  font-size: 22px;
+}
+
+.project-info p {
+  color: #888;
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+.about {
+  background: #111;
+}
+
+.about-text {
+  max-width: 700px;
+  color: #aaa;
+  line-height: 2;
+  font-size: 17px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.skills span {
+  border: 1px solid #444;
+  padding: 12px 20px;
+  color: #ddd;
+  font-size: 13px;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.service {
+  border: 1px solid #292929;
+  padding: 30px;
+}
+
+.service h3 {
+  font-family: 'Space Grotesk';
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.service p { color: #888; line-height: 1.7; }
+
+.contact {
+  text-align: center;
+  background: #ff593d;
+  color: #090909;
+}
+
+.contact .section-label { color: #222; }
+
+.contact h2 {
+  font-family: 'Space Grotesk';
+  font-size: clamp(40px, 8vw, 85px);
+  line-height: 1;
+}
+
+.contact p {
+  margin-top: 20px;
+}
+
+.contact .btn {
+  background: #090909;
+  color: white;
+}
+
+footer {
+  padding: 25px;
+  text-align: center;
+  color: #666;
+  font-size: 12px;
+}
+
+@media(max-width:700px) {
+  nav { padding: 20px 5%; }
+  nav a { margin-left: 10px; font-size: 11px; }
+  .hero { padding: 100px 7%; }
+  .hero h1 { letter-spacing: -3px; }
+  section { padding: 75px 7%; }
+  .work-grid, .services {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">RISHIKA<span>.</span></div>
+  <div>
+    <a href="#work">WORK</a>
+    <a href="#about">ABOUT</a>
+    <a href="#contact">CONTACT</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="tag">VIDEO EDITOR / CREATIVE ARTIST</div>
+
+  <h1>
+    I DON'T JUST<br>
+    EDIT VIDEOS.<br>
+    I CREATE <span class="highlight">FEELINGS.</span>
+  </h1>
+
+  <p>
+    Turning ordinary footage into extraordinary visual
+    experiences through storytelling, creativity and
+    editing.
+  </p>
+
+  <a href="#work" class="btn">EXPLORE MY WORK ↗️</a>
+</header>
+
+<section id="work">
+  <div class="section-label">01 / SELECTED PROJECTS</div>
+  <h2 class="section-title">Things I've Created.</h2>
+
+  <div class="work-grid">
+
+    <div class="project">
+      <video controls poster="">
+        <source src="My_cinematic_edit.mp4" type="video/mp4">
+      </video>
+      <div class="project-info">
+        <h3>Cinematic Universe</h3>
+        <p>Visual storytelling / Cinematic editing</p>
+      </div>
+    </div>
+
+    <div class="project">
+      <video controls>
+        <source src="project2.mp4" type="video/mp4">
+      </video>
+      <div class="project-info">
+        <h3>Beyond Reality</h3>
+        <p>Creative transitions</p>
+      </div>
+    </div>
+
+    <div class="project">
+      <video controls>
+        <source src="project3.mp4" type="video/mp4">
+      </video>
+      <div class="project-info">
+        <h3>Visual Stories</h3>
+        <p>Reels / Content writing</p>
+      </div>
+    </div>
+
+    <div class="project">
+      <video controls>
+        <source src="project4.mp4" type="video/mp4">
+      </video>
+      <div class="project-info">
+        <h3>Creative Experiments</h3>
+        <p> Editing</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="section-label">02 / WHO I AM</div>
+  <h2 class="section-title">Creativity has no limits.</h2>
+
+  <p class="about-text">
+    I'm a creative video editor and  story writer who belives every frame has a story to tell.
+    I specialize in Instagram Reels,Youtube Shorts and creative short filmmaking,blending story,
+    cinematic elements and creative editing to make every frame work.
+    Always experimenting,Always creating.
+
+    I dont just edit videos. I create stories worth watching.
+    
+  </p>
+
+  <div class="skills">
+    <span>Video Editing</span>
+    <span>Visual Effects</span>
+    <span>Content Ideation</span>
+    <span>Creative Writing</span>
+  </div>
+</section>
+
+<section>
+  <div class="section-label">03 / WHAT I DO</div>
+  <h2 class="section-title">My Services.</h2>
+
+  <div class="services">
+    <div class="service">
+      <h3>01. Video Editing</h3>
+      <p>Engaging edits, pacing, sound design and storytelling.</p>
+    </div>
+
+    <div class="service">
+      <h3>02. Reels & Shorts</h3>
+      <p>Eye-catching short-form content for social media.</p>
+    </div>
+
+    <div class="service">
+      <h3>03. Visual Effects</h3>
+      <p>Creative transitions and mind-bending visual experiments.</p>
+    </div>
+
+    <div class="service">
+      <h3>04. Creative Writing</h3>
+      <p>Unique concepts that capture attention.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="section-label">04 / LET'S COLLABORATE</div>
+  <h2>GOT AN IDEA?<br>LET'S CREATE IT.</h2>
+
+  <p>Not just edits. Stories worth remembering.</p>
+
+  <a class="btn"
+     href="mailto:rishikagupta0608@gmail.com">
+     LET'S TALK ↗️
+  </a>
+</section>
+
+<footer>
+  ©️ 2026 RISHIKA. ALL RIGHTS RESERVED.
+  <br><br>
+  Designed with creativity.
+</footer>
+
+</body>
+</html>
